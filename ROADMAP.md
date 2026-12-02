@@ -5,11 +5,10 @@
 - Evolve the web UI into a desktop-like Syncbox experience while preserving the existing website and file-sync flow.
 - Organize built-in and future plugin apps as independent apps within the desktop shell.
 - Define plugin documentation and an SDK before enabling third-party plugin loading.
-- Keep the UI Go-native: server-rendered Go templates/components, HTML, CSS, and small amounts of vanilla JavaScript; do not introduce a TypeScript/React frontend or a Node.js build requirement.
-- Evaluate Go UI libraries such as `templ` with shadcn-templ or templ-components for accessible, reusable controls, while keeping the desktop shell and visual identity custom to Syncbox. Validate compatibility with the current Go 1.22 baseline before adopting dependencies.
+- Build the UI with **Vue and Vite**, integrated with the Go backend; Go remains responsible for server-side APIs and services. Use a Node.js-based frontend build for Vite, but keep production deployment straightforward by bundling built assets with the Go application or serving them locally.
 - Build a polished NAS desktop interface with a consistent app launcher, taskbar, window/workspace handling, keyboard-accessible dialogs and menus, responsive layouts, and light/dark themes. Use CSS transitions and restrained motion; keep file browsing fast and familiar.
 - Use **Tokyo Night Dark** as the initial dark-theme visual direction: deep blue-black surfaces, cool blue/cyan accents, and restrained violet highlights, with clear contrast and accessible focus states. Keep colors as CSS custom properties so themes can evolve; retain a light theme and do not sacrifice readability for aesthetic fidelity.
-- Prefer server-rendered interactions and progressive enhancement (for example, HTMX or focused vanilla JavaScript) over a client-side SPA. Keep dependencies auditable and bundle assets locally where practical.
+- Keep dependencies auditable and bundle assets locally where practical. Prefer accessible, reusable Vue components while keeping the desktop shell and visual identity custom to Syncbox.
 
 ## MCP integration
 
