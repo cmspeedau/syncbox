@@ -3,6 +3,8 @@
 ## Web desktop and apps
 
 - Evolve the web UI into a desktop-like Syncbox experience while preserving the existing website and file-sync flow.
+- Make the **Files** app the central Dropbox/Nextcloud-style experience for browsing, uploading, downloading, organizing, sharing, and syncing files, integrated into the desktop shell.
+- Keep file synchronization between users' devices a core Files capability; make sync status, conflicts, and offline or unavailable states understandable from the app.
 - Organize built-in and future plugin apps as independent apps within the desktop shell.
 - Define plugin documentation and an SDK before enabling third-party plugin loading.
 - Build the UI with **Vue and Vite**, integrated with the Go backend; Go remains responsible for server-side APIs and services. Use a Node.js-based frontend build for Vite, but keep production deployment straightforward by bundling built assets with the Go application or serving them locally.
